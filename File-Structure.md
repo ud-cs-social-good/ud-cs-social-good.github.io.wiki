@@ -49,7 +49,7 @@ should have the following line in our `index.tsx` file:
 ```tsx
 export { NavBar } from './NavBar/NavBar';
 ```
-The reason why this makes life easier is discussed in [Imports and Exports](http://TODO)
+The reason why this makes life easier is discussed in [Imports and Exports](https://github.com/ud-cs-social-good/ud-cs-social-good.github.io/wiki/Imports-and-Exports)
 
 Each component subdirectory should contain the following files:
 ```
