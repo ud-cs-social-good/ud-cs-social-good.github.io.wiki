@@ -1,0 +1,25 @@
+Development on this project is organized using github milestones, issues,
+pull requests, and projects. This page outlines our work flow
+
+## Issues
+When a task needs to be completed, such as adding a new component, or fixing a
+bug, an issue should be opened. When you open the issue you should select
+`Tasks` as the project for the issue.
+
+If you know when this feature should be accomplished by, assign a milestone to
+it. If your not sure if the feature is necessary, the leave the milestone
+blank.
+
+## `Tasks` Project Board
+We use the project board to track what tasks need to be completed. It has the
+following categories:
+
++ **Proposed:** tasks that have been proposed, but have not been added to
+  any milestone. This is for tasks that we are still not sure need to be done
++ **Approved:** tasks that we agree should get done at some point, but haven't
+  been assigned to a sprint
++ **Done:** tasks for this sprint that we've completed. Should be cleared every
+  sprint
++ **In Progress:** tasks that someone is currently working on
++ **Sprint x:** for tasks that have been assigned to specific sprints, but have
+  not been completed and are not currently being worked on.
