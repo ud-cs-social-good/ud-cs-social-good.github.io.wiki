@@ -23,4 +23,10 @@ src/
 
 ```
 ## The `app` Directory
+```
+┌── app/
+│   ├── App.scss
+│   ├── App.test.tsx
+│   └── App.tsx
+```
 The `app/` directory contains **TODO**
