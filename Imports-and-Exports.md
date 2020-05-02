@@ -44,6 +44,6 @@ We also have fewer import statements to refactor if we decide to rename a
 component, as we would only have change the component name we import, not it's
 file path.
 
-> **Note**  we are able to import components and view from anywhere in our
+> **Note:**  we are able to import components and view from anywhere in our
 > project using absolute paths as opposed to relative paths because this
 > application enables absolute paths rooted at the `src/` directory.
