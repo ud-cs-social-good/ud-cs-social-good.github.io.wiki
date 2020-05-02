@@ -1,3 +1,4 @@
+## Overview
 The project's is structured in the following way:
 ```
 src/
@@ -21,4 +22,5 @@ src/
         └── ExampleView.tsx
 
 ```
+## The `app` Directory
 The `app/` directory contains **TODO**
