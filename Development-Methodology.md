@@ -3,7 +3,7 @@ pull requests, and projects. This page outlines our work flow
 
 ## Issues
 When a task needs to be completed, such as adding a new component, or fixing a
-bug, an issue should be opened. When you open the issue you should select
+bug, a [new issue](https://github.com/ud-cs-social-good/ud-cs-social-good.github.io/issues/new/choose) should be opened. When you open the issue you should select
 `Tasks` as the project for the issue.
 
 If you know when this feature should be accomplished by, assign a milestone to
@@ -11,7 +11,7 @@ it. If your not sure if the feature is necessary, the leave the milestone
 blank.
 
 ## `Tasks` Project Board
-We use the project board to track what tasks need to be completed. It has the
+We use [this project board](https://github.com/ud-cs-social-good/ud-cs-social-good.github.io/projects/1) to track what tasks need to be completed. It has the
 following categories:
 
 + **Proposed:** tasks that have been proposed, but have not been added to
