@@ -23,3 +23,21 @@ following categories:
 + **In Progress:** tasks that someone is currently working on
 + **Sprint x:** for tasks that have been assigned to specific sprints, but have
   not been completed and are not currently being worked on.
+
+## Milestones
+Issues are assigned to milestones which specify when we want the issue to be
+resolved by
+
+## Pull Requests
+We generally make changes to project via pull requests. When you start working
+on a feature or bug, make a branch for the feature:
+```sh
+git checkout -b feature-name
+```
+
+When you've finished implementing the feature or fixing the bug, push your
+branch and open a pull request from your branch into the `master` branch. This
+request should reference the issue requesting the feature or bug fix.
+
+If you're a project owner you can then approve the request and merge into
+master. If not you can request approval from a project owner.
