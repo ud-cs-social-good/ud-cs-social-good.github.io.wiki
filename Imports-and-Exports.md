@@ -38,10 +38,11 @@ import {
 ```
 
 This make our code less verbose, easier to read and more maintainable, as we no
-longer need to worry about paths to components in our import statements. We
-also have fewer import statements to refactor if we decide to rename a
+longer need to worry about paths to components in our import statements.
+
+We also have fewer import statements to refactor if we decide to rename a
 component, as we would only have change the component name we import, not it's
-file path
+file path.
 
 > **Note**  we are able to import components and view from anywhere in our
 > project using absolute paths as opposed to relative paths because this
