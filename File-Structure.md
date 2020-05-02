@@ -14,6 +14,7 @@ src/
 │       └── ExampleComponent.tsx
 ├── index.scss
 ├── index.tsx
+├── assets/
 └── views/
     ├── index.tsx
     └── ExampleView/
@@ -22,6 +23,9 @@ src/
         └── ExampleView.tsx
 
 ```
+## The `assets/` Directory
+This directory contains assets like images, fonts, pdfs, and any other files contained in the site
+
 ## The `app/` Directory
 The `app/` directory contains the following files:
 ```
