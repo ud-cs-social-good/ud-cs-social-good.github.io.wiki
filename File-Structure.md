@@ -1,4 +1,3 @@
-## Overview
 The project's is structured in the following way:
 ```
 src/
