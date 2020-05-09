@@ -5,6 +5,10 @@ src/
 │   ├── App.scss
 │   ├── App.test.tsx
 │   └── App.tsx
+├── hooks/
+│   ├── index.tsx
+│   └── ExampleHook/
+│       └── ExampleHook.tsx
 ├── components/
 │   ├── index.tsx
 │   └── ExampleComponent/
@@ -75,3 +79,8 @@ our website has a home page, there will be a subdirectory in `views/` for the
 Since react builds single page applications, when a user clicks on a link to go
 to another page in the website, we don't actually load a new webpage, but
 instead change which view component is visible to the user.
+
+## The `hooks/` Directory
+The `hooks/` directory is structured the same as the `components/` and
+`views/` directories, but instead contains code for stateful services
+that don't belong to a specific component.
